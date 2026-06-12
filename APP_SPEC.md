@@ -27,4 +27,4 @@ Out of scope:
 - Template gallery / multiple layouts (one good layout per format; colors + logo are the branding).
 - Map embeds or geocoding of locations (location is free text).
 
-Production URL: TBD
+Production URL: https://find-us-this-week.vercel.app
