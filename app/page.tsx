@@ -185,7 +185,7 @@ export default function Home() {
                       value={stop.location}
                       onChange={(e) => updateStop(stop.id, { location: e.target.value })}
                       placeholder="Downtown Plaza"
-                      className="min-w-40 flex-1 rounded-md border border-gray-300 px-3 py-2 text-sm"
+                      className="min-w-24 flex-1 rounded-md border border-gray-300 px-3 py-2 text-sm"
                     />
                     <button
                       type="button"
